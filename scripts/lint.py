@@ -108,6 +108,14 @@ def lint(path, fix=False):
     if toc_sections != have:
         errors.append(f"ToC mismatch: ToC has {toc_sections}, README sections are {have}")
 
+    # ponytail: byte/structure floor so a wiped or truncated README fails the
+    # build (230b964 emptied the file to 0 bytes and lint still passed).
+    # Ceiling: if the list is ever deliberately tiny, lower the floor then.
+    if len(text.strip()) < 1000:
+        errors.append(f"README is only {len(text)} bytes - wiped or truncated?")
+    if not sections or sum(len(d["rows"]) for d in sections.values()) == 0:
+        errors.append("README has no table sections or entries - wiped or truncated?")
+
     if fix:
         open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
