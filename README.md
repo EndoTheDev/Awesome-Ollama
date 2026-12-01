@@ -133,6 +133,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [ollama-loop-guard](https://github.com/dustinmoon78/ollama-loop-guard) | Proxy that detects runaway thinking loops and interrupts with in-stream regeneration                   | pip               | MIT        |
 | [Reelsaw](https://github.com/osbytes/reelsaw)                          | Long videos to captioned vertical shorts: local transcription, LLM moment selection, face tracking     | Docker            | AGPL-3.0   |
 | [Reply Better AI](https://github.com/dantnan/reply-better-ai)          | Browser extension to improve writing and draft replies on any page, on-device or via a local server    | Browser extension | MIT        |
+| [Sales Call Intelligence](https://github.com/UbaidBinWaris/qa_STT)     | Sales call transcription with speaker diarization, talk metrics and LLM QA scorecards                  | Source            | MIT        |
 | [Topic Watch](https://github.com/0xzerolight/topic_watch)              | Self-hosted news monitor that uses an LLM to only notify on genuinely new information                  | Docker            | GPL-3.0    |
 | [VoxFlow](https://github.com/KnigguKniggu-droid/voxflow)               | Offline voice dictation: hold a hotkey, speak, a local model writes it at your cursor                  | Download          | MIT        |
 
