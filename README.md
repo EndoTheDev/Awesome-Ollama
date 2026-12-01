@@ -113,6 +113,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                       | Description                                                                                 | Install   | License     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | --------- | ----------- |
+| [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) | Fast, token-efficient open-source Rust + Kotlin Android AI agent with local Ollama & BYOK support, isolated background virtual display, and offline voice (Android 10–16) | [APK](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.1.0-beta) | Apache-2.0 |
 | [Conduck](https://github.com/GigaDuckAI/conduck)                | Native Apple apps for self-hosted AI, voice and text                                        | Download  | Apache-2.0  |
 | [Enchanted](https://github.com/gluonfield/enchanted)            | Native macOS and iOS app                                                                    | Download  | Apache-2.0  |
 | [Maid](https://github.com/Mobile-Artificial-Intelligence/maid)  | Cross-platform Flutter app for local llama.cpp and remote Ollama, OpenAI and Mistral models | Download  | MIT         |
