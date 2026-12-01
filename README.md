@@ -47,6 +47,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [CorvinOS](https://github.com/CorvinLabs/CorvinOS)                           | Agentic OS connecting Ollama to Discord, Telegram, WhatsApp, Slack and email                                         | pip              | Apache-2.0   |
 | [CrustAI](https://github.com/DaveSimoes/CrustAI)                             | Local-first assistant with Telegram, WhatsApp, Discord and Slack integration, no cloud                               | Docker, npm      | MIT          |
 | [digibuddy](https://github.com/FabianGallardo-coder/digibuddy)               | Desktop pet that wanders your screen and chats with a local LLM                                                      | Download         | MIT          |
+| [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI)                    | Native macOS menu bar app that turns Force Click into a context-aware AI lookup popover via any local CLI            | Source           | MIT          |
 | [Grux](https://github.com/dotcomjack/grux)                                   | Native macOS agent for mail, calendar, meetings and an undoable shell, local model, no account                       | Download         | MIT          |
 | [Hermes Agent](https://github.com/nousresearch/hermes-agent)                 | Self-improving AI agent by Nous Research                                                                             | Download         | MIT          |
 | [Hermes Desktop](https://hermes-agent.nousresearch.com/)                     | Native AI assistant app by Nous Research                                                                             | Download         | Proprietary  |
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
