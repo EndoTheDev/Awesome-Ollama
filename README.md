@@ -154,16 +154,17 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## Model Evaluation and Testing Tools
 
-| Name/Link                                                            | Description                                                                                                                                 | Install     | License    |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------- |
-| [inference-vitals](https://github.com/urbanmorph/inference-vitals)   | Local dashboard: tokens per second, memory, swap, GPU heat and power on one timeline                                                        | pip         | MIT        |
-| [LLM Colosseum](https://github.com/asp67/llm-colosseum)              | Real-time RTS arena evaluating LLM tool calling, format discipline and latency                                                              | Source      | MIT        |
-| [LLMxRay](https://github.com/LogneBudo/llmxray)                      | Local observability UI: prompt X-ray (cached, recomputed, silently cut), per-tool cost ledger, GPU map, tool-call fidelity, token streaming | npm, Docker | Apache-2.0 |
-| [Local LLM Arena](https://github.com/sammy995/Local-LLM-Arena)       | Side-by-side local model comparison with blind voting, LLM-as-judge and a private Elo leaderboard                                           | Docker      | MIT        |
-| [mac-llm-calculator](https://github.com/bagdaer1/mac-llm-calculator) | Works out whether a model fits a Mac unified memory and expected tokens per second                                                          | pip         | MIT        |
-| [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
-| [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
-| [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
+| Name/Link                                                                                                      | Description                                                                                                                                 | Install        | License    |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------- |
+| [inference-vitals](https://github.com/urbanmorph/inference-vitals)                                             | Local dashboard: tokens per second, memory, swap, GPU heat and power on one timeline                                                        | pip            | MIT        |
+| [LLM Colosseum](https://github.com/asp67/llm-colosseum)                                                        | Real-time RTS arena evaluating LLM tool calling, format discipline and latency                                                              | Source         | MIT        |
+| [LLMxRay](https://github.com/LogneBudo/llmxray)                                                                | Local observability UI: prompt X-ray (cached, recomputed, silently cut), per-tool cost ledger, GPU map, tool-call fidelity, token streaming | npm, Docker    | Apache-2.0 |
+| [Local LLM Arena](https://github.com/sammy995/Local-LLM-Arena)                                                 | Side-by-side local model comparison with blind voting, LLM-as-judge and a private Elo leaderboard                                           | Docker         | MIT        |
+| [mac-llm-calculator](https://github.com/bagdaer1/mac-llm-calculator)                                           | Works out whether a model fits a Mac unified memory and expected tokens per second                                                          | pip            | MIT        |
+| [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)                                            | Desktop app to evaluate and compare LLM models                                                                                              | Download       | MIT        |
+| [ollama-openwebui-docker-on-rented-gpu](https://github.com/cloudgpu-app/ollama-openwebui-docker-on-rented-gpu) | Docker Compose stack with GGUF + KV-cache VRAM preflight CLI and CPU-offload health check                                                   | Docker, Source | MIT        |
+| [OMeter](https://github.com/EndoTheDev/OMeter)                                                                 | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip            | MIT        |
+| [Remuda](https://github.com/magna-nz/remuda)                                                                   | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew       | MIT        |
 
 ## Libraries
 
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
