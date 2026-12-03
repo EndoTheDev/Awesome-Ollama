@@ -163,6 +163,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [mac-llm-calculator](https://github.com/bagdaer1/mac-llm-calculator) | Works out whether a model fits a Mac unified memory and expected tokens per second                                                          | pip         | MIT        |
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
 | [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
+| [Pi LLM Eval](https://github.com/monaj07/pi-llm-eval)                | Raspberry Pi 5 benchmark for small local LLMs: 160 tasks scored with no LLM judge, plus speed, memory and temperature per case              | Source      | MIT        |
 | [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
 
 ## Libraries
