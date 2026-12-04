@@ -115,6 +115,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | --------- | ----------- |
 | [Conduck](https://github.com/GigaDuckAI/conduck)                | Native Apple apps for self-hosted AI, voice and text                                        | Download  | Apache-2.0  |
 | [Enchanted](https://github.com/gluonfield/enchanted)            | Native macOS and iOS app                                                                    | Download  | Apache-2.0  |
+| [Infinity Vaults](https://www.infinityvaults.com/)              | Encrypted iPhone vault with a chat client for self-hosted and on-device models              | Download  | Proprietary |
 | [Maid](https://github.com/Mobile-Artificial-Intelligence/maid)  | Cross-platform Flutter app for local llama.cpp and remote Ollama, OpenAI and Mistral models | Download  | MIT         |
 | [Quock](https://github.com/matteocelani/quock)                  | Native iPhone chat client for cloud-hosted models, with chat history stored on-device       | Download  | MIT         |
 
