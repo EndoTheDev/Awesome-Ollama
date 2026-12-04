@@ -34,6 +34,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [omnexx](https://github.com/yaegerbomb42/omnexx)                 | Long-running terminal coding agent that commits only what passes tests                                    | npm       | MIT          |
 | [OpenCode](https://github.com/sst/opencode)                      | Open-source terminal coding assistant                                                                     | npm       | MIT          |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent)             | Windows computer-use and coding agent that turns repeated tasks into replayable skills                    | Download  | Apache-2.0   |
+| [Vesper](https://github.com/Kernel-Hunter/vesper)                | Terminal and desktop coding agent with diff review, undo and a test loop                                  | Download  | MIT          |
 | [vixl](https://github.com/vixl-ai/vixl)                          | Local-first desktop coding agent with BYOK and MCP                                                        | Download  | MIT          |
 
 ## Assistants
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
