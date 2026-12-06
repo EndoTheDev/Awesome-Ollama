@@ -34,6 +34,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [omnexx](https://github.com/yaegerbomb42/omnexx)                 | Long-running terminal coding agent that commits only what passes tests                                    | npm       | MIT          |
 | [OpenCode](https://github.com/sst/opencode)                      | Open-source terminal coding assistant                                                                     | npm       | MIT          |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent)             | Windows computer-use and coding agent that turns repeated tasks into replayable skills                    | Download  | Apache-2.0   |
+| [PtahCode](https://github.com/Hive-Academy/PtahCode)             | Desktop app that runs installed coding CLIs and API providers as lanes in one workspace                   | Download  | MIT          |
 | [vixl](https://github.com/vixl-ai/vixl)                          | Local-first desktop coding agent with BYOK and MCP                                                        | Download  | MIT          |
 
 ## Assistants
