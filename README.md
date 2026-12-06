@@ -144,6 +144,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [lucinate](https://github.com/lucinate-ai/lucinate)        | Multi-backend terminal AI chat client for OpenAI-compatible APIs                                               | Download  | Apache-2.0 |
 | [modelfit](https://github.com/Wecko-ai/modelfit)           | Detects your hardware and recommends the best local model that fits, with JSON output                          | npm       | MIT        |
 | [Nanocoder](https://github.com/Nano-Collective/nanocoder)  | Local-first terminal coding agent, bring your own model                                                        | npm       | MIT        |
+| [nightage](https://github.com/ilvy23/local-ai-agent)       | Terminal agent with long-term memory, a coding agent that runs the tests, and web research with sources        | Source    | Apache-2.0 |
 | [ollama-top](https://github.com/glueck-it/ollama-top)      | htop-style terminal UI for local models, GPUs and batch pipelines                                              | Download  | MIT        |
 | [osync](https://github.com/mann1x/osync/)                  | Copy local Ollama models to any accessible remote Ollama instance, C# .NET 8, Windows, macOS, Linux x64/arm64  | Download  | MIT        |
 | [otaku](https://github.com/enclavum/otaku)                 | LLM frontend for roleplay                                                                                      | pip       | AGPL-3.0   |
