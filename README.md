@@ -19,6 +19,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                        | Description                                                                                               | Install   | License      |
 | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------- | ------------ |
+| [AgentDo (AD9)](https://ad9.ai/en/) | Native Rust desktop AI workspace for Windows & macOS (`$0` forever BYOK + Ollama/LM Studio) with side-by-side Context Deck, 1-click repair for 22 local AI tools, 1s SHA-256 rollback & offline AI Coding Wrapped | Download / Homebrew / Scoop | Proprietary |
 | [Alchemist Coder](https://github.com/Alekla0126/alchemist-coder) | Desktop app that runs Claude Code and Codex on local models, with a live tree of every agent and subagent | Download  | AGPL-3.0     |
 | [Claude Code](https://code.claude.com/docs/en/overview)          | Agentic coding tool by Anthropic                                                                          | Download  | Proprietary  |
 | [Cline CLI](https://github.com/cline/cline)                      | Autonomous coding agent for the terminal                                                                  | npm       | Apache-2.0   |
