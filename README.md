@@ -56,6 +56,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [LobeHub](https://github.com/lobehub/lobehub)                                | Chief Agent Operator for 7×24 AI team orchestration                                                                  | Download         | Custom       |
 | [Murmury](https://github.com/GianlucaBave/murmury)                           | Mac app that answers questions from your documents during video calls, with on-device transcription                  | Download         | GPL-3.0      |
 | [OpenClaw](https://github.com/openclaw/openclaw)                             | Personal AI assistant for your devices                                                                               | Download         | MIT          |
+| [Perfect Memory](https://www.perfectmemory.ai)                               | Mac and Windows app that records your screen and meetings locally so you can search them and ask a local model       | Download         | Proprietary  |
 | [PlayPets](https://github.com/gaerae/playpets)                               | Desktop yard where pets chat with you and with each other, and react to coding agents                                | Download         | MIT          |
 | [Talos](https://github.com/talos-kernel/talos)                               | Permission-gated agent where every tool call passes a deterministic policy kernel with an audit log                  | Download         | MIT          |
 
