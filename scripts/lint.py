@@ -16,7 +16,7 @@ INSTALL_ENUM = {
     "Marketplace", "Maven", "pub", "NuGet", "CocoaPods", "Cargo", "Source",
 }
 LICENSE_ENUM = {
-    "MIT", "Apache-2.0", "GPL-3.0", "GPL-2.0", "AGPL-3.0", "BSD-3-Clause",
+    "MIT", "Apache-2.0", "GPL-3.0", "GPL-2.0", "AGPL-3.0", "AGPL-3.0-or-later", "BSD-3-Clause",
     "MPL-2.0", "ISC", "Unlicense", "Custom", "Proprietary",
 }
 BANNED = [":heavy_check_mark:", "✔", "<br", "&nbsp;"]
