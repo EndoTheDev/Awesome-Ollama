@@ -169,6 +169,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                               | Description                                                                                            | Install  | License     |
 | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | -------- | ----------- |
+| [Astreus](https://github.com/astreus-ai/astreus)                        | TypeScript agent framework with memory, RAG, graph workflows, sub-agents and MCP tools                 | npm      | MIT         |
 | [LangChain.dart Ollama](https://github.com/davidmigloz/langchain_dart)  | Ollama integration for LangChain.dart                                                                  | pub      | MIT         |
 | [marimo](https://github.com/marimo-team/marimo)                         | Interactive computing environment with Ollama support                                                  | pip      | Apache-2.0  |
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
