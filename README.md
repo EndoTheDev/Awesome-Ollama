@@ -67,6 +67,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Inferpal](https://github.com/EstaxNet/Inferpal)   | Visual Studio and VS Code coding agent with ghost-text completion  | Marketplace  | GPL-3.0      |
 | [JetBrains](https://www.jetbrains.com/idea/)       | JetBrains IDE AI integration                                       | Download     | Proprietary  |
 | [MindMac](https://mindmac.app/)                    | Native macOS ChatGPT client with inline mode and prompt templates  | Download     | Proprietary  |
+| [Reflexor](https://reflexor.com.br)                | Local coding assistant and agent for VS Code, Cursor and the CLI   | Marketplace  | Proprietary  |
 | [Volt](https://github.com/LeulAria/volt)           | Agentic workspace on the VS Code core with reviewable agent edits  | Download     | MIT          |
 | [VS Code](https://github.com/microsoft/vscode)     | VS Code with Copilot Chat + Ollama                                 | Download     | MIT          |
 | [Xcode](https://developer.apple.com/xcode/)        | Xcode AI integration                                               | Download     | Proprietary  |
