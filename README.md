@@ -58,6 +58,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [OpenClaw](https://github.com/openclaw/openclaw)                             | Personal AI assistant for your devices                                                                               | Download         | MIT          |
 | [PlayPets](https://github.com/gaerae/playpets)                               | Desktop yard where pets chat with you and with each other, and react to coding agents                                | Download         | MIT          |
 | [Talos](https://github.com/talos-kernel/talos)                               | Permission-gated agent where every tool call passes a deterministic policy kernel with an audit log                  | Download         | MIT          |
+| [TulipFarm](https://github.com/TulipFarm/tulipfarm)                          | Self-hosted workspace where agents work from shared tables, files and workflows, with approvals for actions          | Docker, npm      | AGPL-3.0     |
 
 ## IDEs & Editors
 
