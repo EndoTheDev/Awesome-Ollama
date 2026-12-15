@@ -162,6 +162,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Local LLM Arena](https://github.com/sammy995/Local-LLM-Arena)       | Side-by-side local model comparison with blind voting, LLM-as-judge and a private Elo leaderboard                                           | Docker      | MIT        |
 | [mac-llm-calculator](https://github.com/bagdaer1/mac-llm-calculator) | Works out whether a model fits a Mac unified memory and expected tokens per second                                                          | pip         | MIT        |
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
+| [Ollama-Turbo-RTX](https://github.com/Masterm3u/Ollama-Turbo-RTX)    | 1-click Windows RTX optimizer and benchmark tool for Ollama (enables Flash Attention + Q8 KV cache, +29% speed and -50% VRAM)               | Download    | Custom     |
 | [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
 | [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
 
