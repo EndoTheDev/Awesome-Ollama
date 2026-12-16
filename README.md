@@ -150,6 +150,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [quickthink](https://github.com/hermes-labs-ai/quickthink) | Local-first CLI and library wrapping LLM calls with plan-then-answer compression and latency-aware routing     | pip       | Apache-2.0 |
 | [Quorum](https://github.com/Detrol/quorum-cli)             | Multi-agent AI discussions with Ollama auto-discovery and 7 debate methods                                     | pip       | Custom     |
 | [Samuraizer](https://github.com/UladzKha/samuraizer-cli)   | Local-first meeting transcription, summaries, action items and decisions via Whisper                           | npm       | MIT        |
+| [sashko-bash](https://github.com/strtp-org/sashko-bash)    | Shell setup whose ask command explains piped command output, also on servers over an SSH reverse tunnel        | Homebrew  | MIT        |
 | [Sifty](https://github.com/Vortrix5/sifty)                 | Windows maintenance CLI/TUI with an optional local assistant explaining what is safe to clean                  | pip       | MIT        |
 
 ## Model Evaluation and Testing Tools
