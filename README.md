@@ -32,6 +32,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Mercury CLI](https://github.com/Whq02/MercuryCLI)               | Terminal coding agent with parallel sessions and git-worktree crewmates                                   | npm       | Apache-2.0   |
 | [Oh My Pi](https://omp.sh)                                       | Terminal coding agent with IDE-style tools                                                                | Download  | Proprietary  |
 | [omnexx](https://github.com/yaegerbomb42/omnexx)                 | Long-running terminal coding agent that commits only what passes tests                                    | npm       | MIT          |
+| [Open Max](https://github.com/Max17190/open-max)                 | Rust terminal coding agent that writes its own tools and skills as files                                  | Homebrew, npm | MIT          |
 | [OpenCode](https://github.com/sst/opencode)                      | Open-source terminal coding assistant                                                                     | npm       | MIT          |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent)             | Windows computer-use and coding agent that turns repeated tasks into replayable skills                    | Download  | Apache-2.0   |
 | [vixl](https://github.com/vixl-ai/vixl)                          | Local-first desktop coding agent with BYOK and MCP                                                        | Download  | MIT          |
