@@ -138,19 +138,20 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## Terminal
 
-| Name/Link                                                  | Description                                                                                                    | Install   | License    |
-| ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------- | ---------- |
-| [bean](https://github.com/heenatrivedi321-max/bean)        | Picks the right local model for your hardware, downloads it, and hands off to the app                          | Download  | MIT        |
-| [lucinate](https://github.com/lucinate-ai/lucinate)        | Multi-backend terminal AI chat client for OpenAI-compatible APIs                                               | Download  | Apache-2.0 |
-| [modelfit](https://github.com/Wecko-ai/modelfit)           | Detects your hardware and recommends the best local model that fits, with JSON output                          | npm       | MIT        |
-| [Nanocoder](https://github.com/Nano-Collective/nanocoder)  | Local-first terminal coding agent, bring your own model                                                        | npm       | MIT        |
-| [ollama-top](https://github.com/glueck-it/ollama-top)      | htop-style terminal UI for local models, GPUs and batch pipelines                                              | Download  | MIT        |
-| [osync](https://github.com/mann1x/osync/)                  | Copy local Ollama models to any accessible remote Ollama instance, C# .NET 8, Windows, macOS, Linux x64/arm64  | Download  | MIT        |
-| [otaku](https://github.com/enclavum/otaku)                 | LLM frontend for roleplay                                                                                      | pip       | AGPL-3.0   |
-| [quickthink](https://github.com/hermes-labs-ai/quickthink) | Local-first CLI and library wrapping LLM calls with plan-then-answer compression and latency-aware routing     | pip       | Apache-2.0 |
-| [Quorum](https://github.com/Detrol/quorum-cli)             | Multi-agent AI discussions with Ollama auto-discovery and 7 debate methods                                     | pip       | Custom     |
-| [Samuraizer](https://github.com/UladzKha/samuraizer-cli)   | Local-first meeting transcription, summaries, action items and decisions via Whisper                           | npm       | MIT        |
-| [Sifty](https://github.com/Vortrix5/sifty)                 | Windows maintenance CLI/TUI with an optional local assistant explaining what is safe to clean                  | pip       | MIT        |
+| Name/Link                                                  | Description                                                                                                    | Install          | License     |
+| ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ---------------- | ----------- |
+| [bean](https://github.com/heenatrivedi321-max/bean)        | Picks the right local model for your hardware, downloads it, and hands off to the app                          | Download         | MIT         |
+| [lucinate](https://github.com/lucinate-ai/lucinate)        | Multi-backend terminal AI chat client for OpenAI-compatible APIs                                               | Download         | Apache-2.0  |
+| [modelfit](https://github.com/Wecko-ai/modelfit)           | Detects your hardware and recommends the best local model that fits, with JSON output                          | npm              | MIT         |
+| [Nanocoder](https://github.com/Nano-Collective/nanocoder)  | Local-first terminal coding agent, bring your own model                                                        | npm              | MIT         |
+| [ollama-top](https://github.com/glueck-it/ollama-top)      | htop-style terminal UI for local models, GPUs and batch pipelines                                              | Download         | MIT         |
+| [OllamaWireBaran](https://baranavi.gumroad.com/l/dspahf)   | Diagnostic proxy that pins num_ctx, normalises tool arguments and records replayable traces                    | Download, Source | Proprietary |
+| [osync](https://github.com/mann1x/osync/)                  | Copy local Ollama models to any accessible remote Ollama instance, C# .NET 8, Windows, macOS, Linux x64/arm64  | Download         | MIT         |
+| [otaku](https://github.com/enclavum/otaku)                 | LLM frontend for roleplay                                                                                      | pip              | AGPL-3.0    |
+| [quickthink](https://github.com/hermes-labs-ai/quickthink) | Local-first CLI and library wrapping LLM calls with plan-then-answer compression and latency-aware routing     | pip              | Apache-2.0  |
+| [Quorum](https://github.com/Detrol/quorum-cli)             | Multi-agent AI discussions with Ollama auto-discovery and 7 debate methods                                     | pip              | Custom      |
+| [Samuraizer](https://github.com/UladzKha/samuraizer-cli)   | Local-first meeting transcription, summaries, action items and decisions via Whisper                           | npm              | MIT         |
+| [Sifty](https://github.com/Vortrix5/sifty)                 | Windows maintenance CLI/TUI with an optional local assistant explaining what is safe to clean                  | pip              | MIT         |
 
 ## Model Evaluation and Testing Tools
 
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
