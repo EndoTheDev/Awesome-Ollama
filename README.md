@@ -76,7 +76,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                                             | Description                                                                                     | Install                      | License      |
 | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ---------------------------- | ------------ |
-| [Advanced Hybrid RAG Engine](https://github.com/ShashankS1011/advanced-hybrid-rag)    | Document Q&A engine with BM25, ChromaDB, FlashRank reranking, FastAPI SSE API, and Streamlit UI | Docker, Source               | MIT          |
+| [Advanced Hybrid RAG Engine](https://github.com/ShashankS1011/advanced-hybrid-rag)    | Document Q&A engine with BM25, ChromaDB, FlashRank reranking, FastAPI SSE API, and Streamlit UI | Docker, pip, Source          | MIT          |
 | [big-AGI](https://github.com/enricoros/big-AGI)                                       | AI suite with personas, multi-model chats, and code execution                                   | npm                          | MIT          |
 | [BionicGPT](https://github.com/bionic-gpt/bionic-gpt)                                 | On-premise ChatGPT alternative with data confidentiality                                        | Docker, Download             | Apache-2.0   |
 | [CapyBro](https://github.com/phantasmat2018/capy-bro)                                 | Windows global-hotkey text rewriting via local models                                           | Download                     | MIT          |
@@ -175,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
