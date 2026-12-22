@@ -108,6 +108,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Second Brain](https://github.com/mshtawythug/second-brain)                           | Local-first knowledge base CLI with hybrid and GraphRAG search, plus MCP server        | pip, Docker                  | MIT          |
 | [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)                               | Visual LLM workspace where graph edges control which nodes enter model context         | npm                          | MIT          |
 | [Typescript UI](https://github.com/ollama-interface/Ollama-Gui)                       | TypeScript web GUI for Ollama                                                          | npm                          | MIT          |
+| [Vinaa](https://www.vinaa.ai/)                                                        | Native macOS chat app with projects, folders and full-text search                      | Download                     | Proprietary  |
 
 ## Mobile Apps
 
