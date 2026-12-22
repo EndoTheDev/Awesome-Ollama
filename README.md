@@ -57,6 +57,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Murmury](https://github.com/GianlucaBave/murmury)                           | Mac app that answers questions from your documents during video calls, with on-device transcription                  | Download         | GPL-3.0      |
 | [OpenClaw](https://github.com/openclaw/openclaw)                             | Personal AI assistant for your devices                                                                               | Download         | MIT          |
 | [PlayPets](https://github.com/gaerae/playpets)                               | Desktop yard where pets chat with you and with each other, and react to coding agents                                | Download         | MIT          |
+| [Rakazo](https://github.com/elie222/rakazo)                                  | Self-hosted team of AI bots, each with memory, routines, apps and its own computer                                   | Docker, Download | Apache-2.0   |
 | [Talos](https://github.com/talos-kernel/talos)                               | Permission-gated agent where every tool call passes a deterministic policy kernel with an audit log                  | Download         | MIT          |
 
 ## IDEs & Editors
