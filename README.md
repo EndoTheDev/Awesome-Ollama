@@ -163,6 +163,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [mac-llm-calculator](https://github.com/bagdaer1/mac-llm-calculator) | Works out whether a model fits a Mac unified memory and expected tokens per second                                                          | pip         | MIT        |
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
 | [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
+| [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval)    | Benchmark of 20 tasks that checks whether a model can write Rattle code and prove it                                                        | Source      | MIT        |
 | [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
 
 ## Libraries
