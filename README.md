@@ -164,6 +164,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
 | [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
 | [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
+| [RigMatch](https://github.com/DaveEuson/RigMatch)                    | Benchmarks models on your own hardware and scores speed, answer quality and fit                                                             | Download    | MIT        |
 
 ## Libraries
 
