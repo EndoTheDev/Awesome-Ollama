@@ -151,6 +151,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Quorum](https://github.com/Detrol/quorum-cli)             | Multi-agent AI discussions with Ollama auto-discovery and 7 debate methods                                     | pip       | Custom     |
 | [Samuraizer](https://github.com/UladzKha/samuraizer-cli)   | Local-first meeting transcription, summaries, action items and decisions via Whisper                           | npm       | MIT        |
 | [Sifty](https://github.com/Vortrix5/sifty)                 | Windows maintenance CLI/TUI with an optional local assistant explaining what is safe to clean                  | pip       | MIT        |
+| [tokentop](https://github.com/d12ksbt/tokentop)            | Zero-dependency htop-style TUI for local models, VRAM, context windows, token usage, and AI coding-agent costs | npm       | MIT        |
 
 ## Model Evaluation and Testing Tools
 
