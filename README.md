@@ -156,6 +156,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                            | Description                                                                                                                                 | Install     | License    |
 | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------- |
+| [Can I Run Local](https://github.com/canirunlocal/can-i-run-local)   | Pick your exact GPU or Mac plus RAM, get three Ollama models that fit with quant, context and KV cache settings, speed estimates, and exact run commands. Live at canirunlocal.xyz | Web         | MIT        |
 | [inference-vitals](https://github.com/urbanmorph/inference-vitals)   | Local dashboard: tokens per second, memory, swap, GPU heat and power on one timeline                                                        | pip         | MIT        |
 | [LLM Colosseum](https://github.com/asp67/llm-colosseum)              | Real-time RTS arena evaluating LLM tool calling, format discipline and latency                                                              | Source      | MIT        |
 | [LLMxRay](https://github.com/LogneBudo/llmxray)                      | Local observability UI: prompt X-ray (cached, recomputed, silently cut), per-tool cost ledger, GPU map, tool-call fidelity, token streaming | npm, Docker | Apache-2.0 |
