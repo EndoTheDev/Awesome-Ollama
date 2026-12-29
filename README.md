@@ -87,6 +87,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [GramVault](https://github.com/aleksanderislami03-cell/gramvault)                     | Private RAG chat over your saved Instagram content, with citations                     | pip, npm                     | MIT          |
 | [HammerAI](https://www.hammerai.com/desktop)                                          | Offline AI character chat powered by Ollama and Llama.cpp                              | Download                     | Proprietary  |
 | [HTML UI](https://github.com/ollama-ui/ollama-ui)                                     | Simple HTML UI for Ollama                                                              | Download, Browser extension  | MIT          |
+| [Insitu](https://github.com/fengfangwen061026/insitu)                                 | Local-first bilingual PDF reader for academic papers with native OCR & flashcards      | Download                     | Apache-2.0   |
 | [JoeBro](https://github.com/joexk1/JoeBro)                                            | Native macOS AI workspace with chat, documents, memory and MCP tools                   | Download                     | GPL-3.0      |
 | [Knovum](https://github.com/madebyzan/knovum)                                         | Local-first desktop AI workspace on an infinite 2D canvas with LanceDB RAG and Whisper | Download                     | Apache-2.0   |
 | [LibreChat](https://github.com/danny-avila/LibreChat)                                 | Multi-provider ChatGPT clone with agents, MCP, and presets                             | Docker, npm                  | MIT          |
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
