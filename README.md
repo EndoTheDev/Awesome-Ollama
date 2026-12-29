@@ -54,6 +54,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [kwant](https://github.com/alexsergivan/kwant)                               | Self-hosted team of AI bots in one binary, with separate spaces, @mention handoffs, scheduled routines and approvals | Download, Docker | AGPL-3.0     |
 | [IELTS Prep](https://github.com/Luxshan2000/ielts-prep)                      | On-device IELTS practice app with a voice speaking examiner and band-score feedback on essays                        | Download         | MIT          |
 | [LobeHub](https://github.com/lobehub/lobehub)                                | Chief Agent Operator for 7×24 AI team orchestration                                                                  | Download         | Custom       |
+| [Mia](https://github.com/dizofdx/mia-assistant)                              | Offline-first Windows voice assistant and Telegram bot with Whisper, Silero TTS, and a FastAPI web panel             | Download, Source | MIT          |
 | [Murmury](https://github.com/GianlucaBave/murmury)                           | Mac app that answers questions from your documents during video calls, with on-device transcription                  | Download         | GPL-3.0      |
 | [OpenClaw](https://github.com/openclaw/openclaw)                             | Personal AI assistant for your devices                                                                               | Download         | MIT          |
 | [PlayPets](https://github.com/gaerae/playpets)                               | Desktop yard where pets chat with you and with each other, and react to coding agents                                | Download         | MIT          |
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
