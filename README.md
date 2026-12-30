@@ -134,6 +134,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Reelsaw](https://github.com/osbytes/reelsaw)                          | Long videos to captioned vertical shorts: local transcription, LLM moment selection, face tracking     | Docker            | AGPL-3.0   |
 | [Reply Better AI](https://github.com/dantnan/reply-better-ai)          | Browser extension to improve writing and draft replies on any page, on-device or via a local server    | Browser extension | MIT        |
 | [Topic Watch](https://github.com/0xzerolight/topic_watch)              | Self-hosted news monitor that uses an LLM to only notify on genuinely new information                  | Docker            | GPL-3.0    |
+| [UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive)          | Desktop agent that watches your screen and clicks and types for you, by text or voice                  | Download, Source  | MIT        |
 | [VoxFlow](https://github.com/KnigguKniggu-droid/voxflow)               | Offline voice dictation: hold a hotkey, speak, a local model writes it at your cursor                  | Download          | MIT        |
 
 ## Terminal
