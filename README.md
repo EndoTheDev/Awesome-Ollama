@@ -156,6 +156,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 | Name/Link                                                            | Description                                                                                                                                 | Install     | License    |
 | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------- |
+| [AgentMeter](https://github.com/Kit3713/AgentMeter)                  | Tracks local runtime CPU and memory and compares generation speeds from exported request summaries                                          | Download    | MIT        |
 | [inference-vitals](https://github.com/urbanmorph/inference-vitals)   | Local dashboard: tokens per second, memory, swap, GPU heat and power on one timeline                                                        | pip         | MIT        |
 | [LLM Colosseum](https://github.com/asp67/llm-colosseum)              | Real-time RTS arena evaluating LLM tool calling, format discipline and latency                                                              | Source      | MIT        |
 | [LLMxRay](https://github.com/LogneBudo/llmxray)                      | Local observability UI: prompt X-ray (cached, recomputed, silently cut), per-tool cost ledger, GPU map, tool-call fidelity, token streaming | npm, Docker | Apache-2.0 |
