@@ -123,6 +123,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | Name/Link                                                              | Description                                                                                            | Install           | License    |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------- | ---------- |
 | [AmicoScript](https://github.com/sim186/AmicoScript)                   | Local audio and video transcription with speaker diarization, search and LLM summaries                 | pip, Docker       | MIT        |
+| [CallBrace](https://github.com/gorbenborgen-maker/callbrace)           | Local OpenAI and Anthropic repair proxy with tool-call firewall, MCP schema sanitizer, and router      | pip, Docker       | Apache-2.0 |
 | [Dify.AI](https://github.com/langgenius/dify)                          | Production-ready platform for agentic workflow development                                             | Download, Docker  | Custom     |
 | [EpochGo](https://github.com/AryanDinakaran/EpochGo)                   | Autonomous local-first AutoML platform powered by Ollama to benchmark, tune, and deploy ML models      | pip, Source       | MIT        |
 | [iscooked](https://github.com/dinosoup1/iscooked)                      | Security scanner for Ollama and local AI setups: network exposure, API auth, file permissions          | Source            | MIT        |
