@@ -164,6 +164,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search)  | Desktop app to evaluate and compare LLM models                                                                                              | Download    | MIT        |
 | [OMeter](https://github.com/EndoTheDev/OMeter)                       | Benchmark and compare Ollama models across local and cloud endpoints                                                                        | pip         | MIT        |
 | [Remuda](https://github.com/magna-nz/remuda)                         | Test and tune local models with a built-in Modelfile editor                                                                                 | Homebrew    | MIT        |
+| [tokencity](https://github.com/SDEAvinash/tokencity)                 | 3D city showing per-token memory bandwidth, KV cache and GPU load on Apple silicon, with a benchmark leaderboard                            | Homebrew    | MIT        |
 
 ## Libraries
 
