@@ -61,17 +61,17 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## IDEs & Editors
 
-| Name/Link                                          | Description                                                        | Install      | License      |
-| -------------------------------------------------- | ------------------------------------------------------------------ | ------------ | ------------ |
-| [Cline](https://github.com/cline/cline)            | VS Code coding assistant                                           | Marketplace  | Apache-2.0   |
-| [Inferpal](https://github.com/EstaxNet/Inferpal)   | Visual Studio and VS Code coding agent with ghost-text completion  | Marketplace  | GPL-3.0      |
-| [JetBrains](https://www.jetbrains.com/idea/)       | JetBrains IDE AI integration                                       | Download     | Proprietary  |
-| [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) | Ready local-model + MCP configs for Continue, Cline, Roo Code, aider, Claude Desktop and Cursor | Source | MIT |
-| [MindMac](https://mindmac.app/)                    | Native macOS ChatGPT client with inline mode and prompt templates  | Download     | Proprietary  |
-| [Volt](https://github.com/LeulAria/volt)           | Agentic workspace on the VS Code core with reviewable agent edits  | Download     | MIT          |
-| [VS Code](https://github.com/microsoft/vscode)     | VS Code with Copilot Chat + Ollama                                 | Download     | MIT          |
-| [Xcode](https://developer.apple.com/xcode/)        | Xcode AI integration                                               | Download     | Proprietary  |
-| [Zed](https://github.com/zed-industries/zed)       | Zed editor AI integration                                          | Download     | Apache-2.0   |
+| Name/Link                                                                             | Description                                                                                        | Install      | License      |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------ | ------------ |
+| [Cline](https://github.com/cline/cline)                                               | VS Code coding assistant                                                                           | Marketplace  | Apache-2.0   |
+| [Inferpal](https://github.com/EstaxNet/Inferpal)                                      | Visual Studio and VS Code coding agent with ghost-text completion                                  | Marketplace  | GPL-3.0      |
+| [JetBrains](https://www.jetbrains.com/idea/)                                          | JetBrains IDE AI integration                                                                       | Download     | Proprietary  |
+| [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) | Ready local-model and MCP configs for Continue, Cline, Roo Code, aider, Claude Desktop, and Cursor | Source       | MIT          |
+| [MindMac](https://mindmac.app/)                                                       | Native macOS ChatGPT client with inline mode and prompt templates                                  | Download     | Proprietary  |
+| [Volt](https://github.com/LeulAria/volt)                                              | Agentic workspace on the VS Code core with reviewable agent edits                                  | Download     | MIT          |
+| [VS Code](https://github.com/microsoft/vscode)                                        | VS Code with Copilot Chat + Ollama                                                                 | Download     | MIT          |
+| [Xcode](https://developer.apple.com/xcode/)                                           | Xcode AI integration                                                                               | Download     | Proprietary  |
+| [Zed](https://github.com/zed-industries/zed)                                          | Zed editor AI integration                                                                          | Download     | Apache-2.0   |
 
 ## Chat & RAG
 
@@ -142,8 +142,6 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | Name/Link                                                  | Description                                                                                                    | Install   | License    |
 | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------- | ---------- |
 | [bean](https://github.com/heenatrivedi321-max/bean)        | Picks the right local model for your hardware, downloads it, and hands off to the app                          | Download  | MIT        |
-| [laertes-ast-map](https://github.com/LaertesAI/laertes-ast-map) | MCP server + CLI: compact repo and symbol maps within a hard byte budget for coding agents | Source | MIT |
-| [laertes-budget-mcp](https://github.com/LaertesAI/laertes-budget-mcp) | MCP server + CLI: compresses long build/test/diff output to a hard byte budget, keeps error lines | Source | MIT |
 | [lucinate](https://github.com/lucinate-ai/lucinate)        | Multi-backend terminal AI chat client for OpenAI-compatible APIs                                               | Download  | Apache-2.0 |
 | [modelfit](https://github.com/Wecko-ai/modelfit)           | Detects your hardware and recommends the best local model that fits, with JSON output                          | npm       | MIT        |
 | [Nanocoder](https://github.com/Nano-Collective/nanocoder)  | Local-first terminal coding agent, bring your own model                                                        | npm       | MIT        |
@@ -174,7 +172,6 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | -------- | ----------- |
 | [LangChain.dart Ollama](https://github.com/davidmigloz/langchain_dart)  | Ollama integration for LangChain.dart                                                                  | pub      | MIT         |
 | [marimo](https://github.com/marimo-team/marimo)                         | Interactive computing environment with Ollama support                                                  | pip      | Apache-2.0  |
-| [nostos-router-sdk](https://github.com/LaertesAI/nostos-router-sdk) | Local tool-call routing and abstention gate for Ollama / llama-server, Python + TypeScript | pip, npm | MIT |
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
