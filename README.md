@@ -58,6 +58,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [OpenClaw](https://github.com/openclaw/openclaw)                             | Personal AI assistant for your devices                                                                               | Download         | MIT          |
 | [PlayPets](https://github.com/gaerae/playpets)                               | Desktop yard where pets chat with you and with each other, and react to coding agents                                | Download         | MIT          |
 | [Talos](https://github.com/talos-kernel/talos)                               | Permission-gated agent where every tool call passes a deterministic policy kernel with an audit log                  | Download         | MIT          |
+| [TrueHalo](https://github.com/Neksand/TrueHalo)                              | Lightweight AI screen overlay with region capture and on-device OCR for macOS, Windows, and Linux                    | Download         | GPL-3.0      |
 
 ## IDEs & Editors
 
@@ -174,6 +175,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [Ollama SDK for .NET](https://github.com/tryAGI/Ollama)                 | Based on OpenAPI specification, From .Net Framework to .NET 8 including latest features like trimming  | NuGet    | MIT         |
 | [Ollama SDK for Dart](https://github.com/davidmigloz/ai_clients_dart)   | Dart client for Ollama API                                                                             | pub      | MIT         |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI)                 | Multi-agent framework with Ollama support                                                              | pip, npm | MIT         |
+
 
 
 
